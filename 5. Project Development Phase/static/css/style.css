@@ -1,0 +1,181 @@
+
+
+.topnav{
+    background:#2E8B57;
+    overflow:hidden;
+}
+
+.topnav a{
+    float:left;
+    display:block;
+    color:white;
+    text-align:center;
+    padding:14px 18px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.topnav a:hover{
+    background:#45a049;
+}
+
+.topnav a.active{
+    background:#1d6b42;
+}
+
+
+
+.hero{
+    background:url("../images/background.png");
+    background-size:cover;
+    background-position:center;
+    height:90vh;
+}
+
+.hero-overlay{
+    background:rgba(255,255,255,0.30);
+    height:100%;
+    padding:30px;
+}
+
+.center-logo{
+    margin-top:140px;
+    text-align:center;
+    font-size:90px;
+    font-weight:bold;
+    color:rgba(0,0,0,0.35);
+}
+
+   
+
+.findcrop-page{
+    background:url("../images/crop.jpeg");
+    background-size:cover;
+    background-position:center;
+    min-height:90vh;
+    padding:30px;
+}
+
+
+.title-bar{
+    width:100%;
+    background:#FFD700;
+    padding:12px 20px;
+    margin-bottom:30px;
+}
+
+.title-bar h1{
+    color:#ff6600;
+    font-size:48px;
+    font-style:italic;
+    text-align:right;
+}
+
+
+
+.form-container{
+
+    width:380px;
+    margin-left:auto;
+    margin-right:80px;
+    background:rgba(255,255,255,0.85);
+    padding:25px;
+    border-radius:8px;
+
+}
+
+.form-container h2{
+
+    text-align:center;
+    margin-bottom:20px;
+    color:black;
+
+}
+
+.form-container label{
+
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+
+}
+
+.form-container input{
+
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:12px;
+    border:1px solid #ccc;
+    border-radius:4px;
+
+}
+
+.form-container button{
+
+    width:100%;
+    padding:12px;
+    background:#0066ff;
+    color:white;
+    border:none;
+    border-radius:4px;
+    font-size:18px;
+    cursor:pointer;
+
+}
+
+.form-container button:hover{
+
+    background:#004ecc;
+
+}
+
+
+
+.prediction-box{
+
+    margin-top:30px;
+    width:100%;
+    background:black;
+    color:white;
+    padding:15px;
+    font-size:28px;
+    font-style:italic;
+    font-weight:bold;
+    text-align:left;
+
+}
+ 
+
+.about-container{
+    width:95%;
+    height:520px;
+    margin:20px auto;
+    border-radius:10px;
+    background:url("../images/about.jpeg");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.about-content{
+    position:absolute;
+    top:20px;
+    left:20px;
+    right:20px;
+    color:black;
+}
+
+.about-content h2{
+    font-size:32px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.about-content p{
+    width:98%;
+    font-size:18px;
+    line-height:1.5;
+    text-align:justify;
+}
